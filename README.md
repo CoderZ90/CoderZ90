@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://helloadi.vercel.app">
+    <img src="./cover.png" width="100%" alt="Aditya Singh" />
+  </a>
+</p>
+
+<br />
+
 # Heloooooo There 👋
 
 <br />
